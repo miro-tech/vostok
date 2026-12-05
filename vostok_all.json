@@ -1,13 +1,12 @@
 {
-  "total_unique": 9,
+  "total_unique": 8,
   "sources": {
-    "vostok-rtdb": 2,
+    "vostok-rtdb": 1,
     "nooken-rtdb": 4,
     "nooken-encrypted": 3
   },
   "configs": [
-    "vless://d49d6f16-3c86-4125-9700-629ee91c2018@201.8.94.217:443?sni=alfabank.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=-JUVsR5NaeLN_v_S2xp9MybqVPz69kg1VEcQ7sMe_1A&sid=014be00a29aa2fbe&flow=xtls-rprx-vision#VM_485482.local_country-CZ",
-    "vless://0ab3b0b8-bf3f-421d-bb67-6abbdf2fe459@48.103.247.108:443?sni=cloud.mail.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=G31aqrVRP5iOqR3dSfYDIjcdi82pQK4YnWg96Dt_SDY&sid=66da465753aea7ae&flow=xtls-rprx-vision#VM_444210.local_country-FI",
+    "vless://b08c1234-8e79-4ece-b563-bd4ede7a2884@48.103.247.92:443?sni=animego.me&encryption=none&security=reality&type=tcp&fp=chrome&pbk=6KXGASvtMvpDt3Xxci2FSQ0WZswdQmcy760TGmFsrzc&sid=46210c1450fd5085&flow=xtls-rprx-vision#VM_108115.local_country-FI",
     "vless://925ca2b7-5d1e-49f5-b1d7-a562d240736a@185.31.200.202:443?sni=cdn.jsdelivr.net&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=tL4AupzcJujTWpKxguSXxloJv8gGkZTmWI3dfbcHiU8&sid=&spx=%2F#server_e9kbmb_3",
     "vless://79ce6d29-fa38-4a19-9f80-14d66ff2e037@185.31.200.14:443?sni=tile0.maps.2gis.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=qYgGrSp38RwZqjjEx3TrxcYCbG1LjaFBOhB2Xb0Hmmo&sid=&spx=%2F#server_e9kbmb_4",
     "vless://cfadf87a-6122-415f-bc3e-16131a048562@185.31.200.243:443?sni=static.cloudflareinsights.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=t1Jru8U4_kK8ShwKNmcisipZ6tDO_q3GDQaCh4rxJHk&sid=&spx=%2F#server_e9kbmb_1",
