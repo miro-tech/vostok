@@ -6,7 +6,7 @@
     "nooken-encrypted": 3
   },
   "configs": [
-    "vless://a2c2c24f-3edd-4302-b2f5-53fcc10c97c9@89.125.188.26:443?sni=alfabank.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=azUGzkQCJ072BCbNuPsLCW36Bq1n6BubwUo5zkFAGwk&sid=49d80aaf66813dc5&flow=xtls-rprx-vision#VM_434585.local_country-NL",
+    "vless://fdb2785c-7b10-47d1-bb84-9672b059e17d@48.103.247.77:443?sni=api-maps.yandex.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=vE8t5njfxwNcWgnw5jtF26yCzxxt7RMA6QGVZv36Qjg&sid=230466f1326ff79e&flow=xtls-rprx-vision#VM_444210.local_country-FI",
     "vless://925ca2b7-5d1e-49f5-b1d7-a562d240736a@185.31.200.202:443?sni=cdn.jsdelivr.net&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=tL4AupzcJujTWpKxguSXxloJv8gGkZTmWI3dfbcHiU8&sid=&spx=%2F#server_e9kbmb_3",
     "vless://79ce6d29-fa38-4a19-9f80-14d66ff2e037@185.31.200.14:443?sni=tile0.maps.2gis.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=qYgGrSp38RwZqjjEx3TrxcYCbG1LjaFBOhB2Xb0Hmmo&sid=&spx=%2F#server_e9kbmb_4",
     "vless://cfadf87a-6122-415f-bc3e-16131a048562@185.31.200.243:443?sni=static.cloudflareinsights.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=t1Jru8U4_kK8ShwKNmcisipZ6tDO_q3GDQaCh4rxJHk&sid=&spx=%2F#server_e9kbmb_1",
