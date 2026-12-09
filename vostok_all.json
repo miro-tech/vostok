@@ -1,20 +1,17 @@
 {
-  "total_unique": 11,
+  "total_unique": 9,
   "sources": {
     "vostok-rtdb": 2,
     "nooken-rtdb": 4,
-    "vostok-encrypted": 2,
     "nooken-encrypted": 3
   },
   "configs": [
-    "vless://671505d9-f375-429f-8f93-6f7fa14ec41b@48.103.137.219:443?sni=api-maps.yandex.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=5Dn_gdShI9cPYFWVno3F6xy5psqtAofaDRDDWchMmwc&sid=a72ba071c20c537f&flow=xtls-rprx-vision#VM_358446.local_country-US",
-    "vless://10705630-0eef-4647-a319-6aab223b260b@48.103.116.13:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=6GozXVvXkxZoIymQCTtIgUaNHJ_7FvubdvqW9-x7oEI&sid=741653385effec50&flow=xtls-rprx-vision#VM_777531.local_country-US",
+    "vless://52c8e8c5-0bc3-4ec7-96a4-89dd69b3cdd8@48.103.116.61:443?sni=max.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=HDiG8HW-x0SKaZm_-DDhD0Yv6Vs68zcEJfsz2ahRAHw&sid=a6b14310fa353474&flow=xtls-rprx-vision#VM_777531.local_country-SE",
+    "vless://0cda7078-83ea-4a16-81f3-046925a32c14@48.103.116.62:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=j92VLaf83gacBL_KgzniVkdXpGE1ZEHUb6gLh4DVvUg&sid=25a8c26c01815e2f&flow=xtls-rprx-vision#VM_602199.local_country-SE",
     "vless://925ca2b7-5d1e-49f5-b1d7-a562d240736a@185.31.200.202:443?sni=cdn.jsdelivr.net&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=tL4AupzcJujTWpKxguSXxloJv8gGkZTmWI3dfbcHiU8&sid=&spx=%2F#server_e9kbmb_3",
     "vless://79ce6d29-fa38-4a19-9f80-14d66ff2e037@185.31.200.14:443?sni=tile0.maps.2gis.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=qYgGrSp38RwZqjjEx3TrxcYCbG1LjaFBOhB2Xb0Hmmo&sid=&spx=%2F#server_e9kbmb_4",
     "vless://cfadf87a-6122-415f-bc3e-16131a048562@185.31.200.243:443?sni=static.cloudflareinsights.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=t1Jru8U4_kK8ShwKNmcisipZ6tDO_q3GDQaCh4rxJHk&sid=&spx=%2F#server_e9kbmb_1",
     "vless://b93245ee-98a4-4a00-abac-faa3a65d9eb7@185.31.200.127:443?sni=tile0.maps.2gis.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=lbghU-AN6_GDJSjj0IkxRfHyIWDH_Ef9K1az7IG37i0&sid=&spx=%2F#server_e9kbmb_2",
-    "vless://dc9770c7-242f-4936-b5f3-4da43d98a58a@48.103.116.23:443?sni=alfabank.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=knS7FGy_Ri3xehsXq-FPMJcCaVhlR5yAgm5dyDmm8y0&sid=ee3c36b9b8da03c9&flow=xtls-rprx-vision#VM_347687.local_country-US",
-    "vless://8804c734-3da0-43ad-bd84-6dbea6f8ebd3@48.103.116.14:443?sni=max.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=vMktl6EZs5C4lTGYbfLgFsiWBR91uMvNMyBhZ1IliH4&sid=4ce6c59c3075194e&flow=xtls-rprx-vision#VM_345851.local_country-US",
     "vless://b4885062-b99f-4303-8315-32273ae3e982@179.254.92.105:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=t529l491xxEXpM-FualWumQiAnI2najiEX2IEw_1gTM&sid=dedc50b0f748eccd&flow=xtls-rprx-vision#VM_421415.local_country-US",
     "vless://d7302dea-799f-4d9b-999f-5bfcca9503f7@179.254.92.107:443?sni=wikiportal.su&encryption=none&security=reality&type=tcp&fp=chrome&pbk=Z05ZkYK4SD8uwmDLmpvaaNUAR_HDUTCiO7ssR68Czlw&sid=54ccfde5ef8a50d6&flow=xtls-rprx-vision#VM_305042.local_country-US",
     "vless://001a25e8-1a58-48c7-b928-7929a68472f4@162.35.245.12:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=-Zz9z9oy1UDGWXL4mW_OC1Kfippq9ud4PL6MsJubHng&sid=9a5206811bc42d8e&flow=xtls-rprx-vision#VM_937380.local_country-FI"
