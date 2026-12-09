@@ -6,8 +6,8 @@
     "nooken-encrypted": 3
   },
   "configs": [
-    "vless://52c8e8c5-0bc3-4ec7-96a4-89dd69b3cdd8@48.103.116.61:443?sni=max.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=HDiG8HW-x0SKaZm_-DDhD0Yv6Vs68zcEJfsz2ahRAHw&sid=a6b14310fa353474&flow=xtls-rprx-vision#VM_777531.local_country-SE",
-    "vless://0cda7078-83ea-4a16-81f3-046925a32c14@48.103.116.62:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=j92VLaf83gacBL_KgzniVkdXpGE1ZEHUb6gLh4DVvUg&sid=25a8c26c01815e2f&flow=xtls-rprx-vision#VM_602199.local_country-SE",
+    "vless://9f4ed073-f1a2-4725-ab0e-abc180f3508d@13.143.236.28:443?sni=api-maps.yandex.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=xsKNp1uiFd_jh-SEMPe3kpggUefxMmvOclrYSeKxzHg&sid=8489764cee10b401&flow=xtls-rprx-vision#VM_526126.local_country-RO",
+    "vless://d7152e7c-0f91-48d6-9191-be332fb5cc97@48.103.116.191:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=UCH3NjLpQh_L15ZqIOdCLH3O68ZtHHEDjaLuczL94lE&sid=34a511a20a44cf04&flow=xtls-rprx-vision#VM_242008.local_country-SE",
     "vless://925ca2b7-5d1e-49f5-b1d7-a562d240736a@185.31.200.202:443?sni=cdn.jsdelivr.net&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=tL4AupzcJujTWpKxguSXxloJv8gGkZTmWI3dfbcHiU8&sid=&spx=%2F#server_e9kbmb_3",
     "vless://79ce6d29-fa38-4a19-9f80-14d66ff2e037@185.31.200.14:443?sni=tile0.maps.2gis.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=qYgGrSp38RwZqjjEx3TrxcYCbG1LjaFBOhB2Xb0Hmmo&sid=&spx=%2F#server_e9kbmb_4",
     "vless://cfadf87a-6122-415f-bc3e-16131a048562@185.31.200.243:443?sni=static.cloudflareinsights.com&fp=chrome&type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=t1Jru8U4_kK8ShwKNmcisipZ6tDO_q3GDQaCh4rxJHk&sid=&spx=%2F#server_e9kbmb_1",
