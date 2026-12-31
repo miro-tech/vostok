@@ -1,15 +1,13 @@
 {
-  "total_unique": 5,
+  "total_unique": 4,
   "sources": {
     "vostok-rtdb": 1,
-    "nooken-rtdb": 3,
-    "vostok-encrypted": 1
+    "nooken-rtdb": 3
   },
   "configs": [
-    "vless://b57e3ffa-dfe9-4696-a281-e99488fddcfe@91.108.239.201:443?sni=rutube.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=soZy-uhVSPPUubj3wTwYSeTWG4SoSN3wdypFjqtowj8&sid=5434bb8ac8ca9fb7&flow=xtls-rprx-vision#VM_290687.local_country-FI",
+    "vless://e8fc6741-c2e5-4801-8037-533e2f52b0ae@31.77.70.228:443?sni=rutube.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=clEm3xeNEtGQvQzOzmeltFaRq1tTMRHSja05PRGUkVg&sid=5d2078f4f495f5cf&flow=xtls-rprx-vision#VM_445915.local_country-NL",
     "vless://b4885062-b99f-4303-8315-32273ae3e982@179.254.92.105:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=t529l491xxEXpM-FualWumQiAnI2najiEX2IEw_1gTM&sid=dedc50b0f748eccd&flow=xtls-rprx-vision#VM_421415.local_country-US",
     "vless://d7302dea-799f-4d9b-999f-5bfcca9503f7@179.254.92.107:443?sni=wikiportal.su&encryption=none&security=reality&type=tcp&fp=chrome&pbk=Z05ZkYK4SD8uwmDLmpvaaNUAR_HDUTCiO7ssR68Czlw&sid=54ccfde5ef8a50d6&flow=xtls-rprx-vision#VM_305042.local_country-US",
-    "vless://001a25e8-1a58-48c7-b928-7929a68472f4@162.35.245.12:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=-Zz9z9oy1UDGWXL4mW_OC1Kfippq9ud4PL6MsJubHng&sid=9a5206811bc42d8e&flow=xtls-rprx-vision#VM_937380.local_country-FI",
-    "vless://acbd6e5e-5af0-4069-8745-08fb81e2bc7d@91.108.239.157:443?sni=api-maps.yandex.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=B-qn3C6zGBfotRvdHOFEGY6fTa_l7yGxO59M5YlM8Hk&sid=7fd1117671313b48&flow=xtls-rprx-vision#VM_290687.local_country-FI"
+    "vless://001a25e8-1a58-48c7-b928-7929a68472f4@162.35.245.12:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=-Zz9z9oy1UDGWXL4mW_OC1Kfippq9ud4PL6MsJubHng&sid=9a5206811bc42d8e&flow=xtls-rprx-vision#VM_937380.local_country-FI"
   ]
 }
