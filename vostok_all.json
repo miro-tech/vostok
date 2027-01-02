@@ -5,7 +5,7 @@
     "nooken-rtdb": 3
   },
   "configs": [
-    "vless://c4387a70-0eb6-4b77-ab79-a4b560068f30@13.143.236.32:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=1VK8ZSNWQZqA1ptA_nAquYCLVjZUoyu_DQ7ySmOYABg&sid=368a14ccc06b41dc&flow=xtls-rprx-vision#VM_794839.local_country-RO",
+    "vless://92baeadc-853b-4fed-89da-ebc5e8f0cebb@89.125.166.159:443?sni=cloud.mail.ru&encryption=none&security=reality&type=tcp&fp=chrome&pbk=ttQkuquPU_RGNDRfFVbj00HdVZuDc61FAA0Y1mxcGwY&sid=663bf369b8db8603&flow=xtls-rprx-vision#VM_794839.local_country-RO",
     "vless://b4885062-b99f-4303-8315-32273ae3e982@179.254.92.105:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=t529l491xxEXpM-FualWumQiAnI2najiEX2IEw_1gTM&sid=dedc50b0f748eccd&flow=xtls-rprx-vision#VM_421415.local_country-US",
     "vless://d7302dea-799f-4d9b-999f-5bfcca9503f7@179.254.92.107:443?sni=wikiportal.su&encryption=none&security=reality&type=tcp&fp=chrome&pbk=Z05ZkYK4SD8uwmDLmpvaaNUAR_HDUTCiO7ssR68Czlw&sid=54ccfde5ef8a50d6&flow=xtls-rprx-vision#VM_305042.local_country-US",
     "vless://001a25e8-1a58-48c7-b928-7929a68472f4@162.35.245.12:443?sni=github.com&encryption=none&security=reality&type=tcp&fp=chrome&pbk=-Zz9z9oy1UDGWXL4mW_OC1Kfippq9ud4PL6MsJubHng&sid=9a5206811bc42d8e&flow=xtls-rprx-vision#VM_937380.local_country-FI"
